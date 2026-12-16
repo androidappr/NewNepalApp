@@ -1,5 +1,56 @@
 [
   {
+    "link": "https://www.sidhakura.com/detail/32443",
+    "title": "कुहिरो र शीतलहरले बढ्यो चिसो",
+    "description": "रुपन्देहीमा बाक्लो कुहिरोसँगै शीतलहर चल्न थालेपछि जनजीवन प्रभावित भएको छ । सोमबारदेखि मौसममा आएको परिवर्तनसँगै जिल्लामा चिसो ह्वात्तै बढेपछि सर्वसाधारणको दैनिकी कष्टकर बनेको हो ।",
+    "categories": [],
+    "pub_date": "2026-12-16T09:02:29+05:45",
+    "image_url": "https://www.sidhakura.com/uploads/posts/chiso-hussu-1766299787.jpg",
+    "source_name": "SIDHAKURA.COM"
+  },
+  {
+    "link": "https://www.onlinekhabar.com/2026/12/2078102/national-id-card-mandatory-from-today-to-avail-health-insurance-services",
+    "title": "स्वास्थ्य बीमा सेवा लिन आजदेखि राष्ट्रिय परिचयपत्र अनिवार्य",
+    "description": "विशेषगरी स्वास्थ्य बीमाका सेवालाई डिजिटल बनाउने र कार्डको दुरुपयोग रोक्न पनि यस्तो कार्य अघि बढाइएको उनको भनाइ छ ।",
+    "categories": [
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-16T09:01:12+05:45",
+    "image_url": "https://www.onlinekhabar.com/wp-content/uploads/2026/07/rastriya_parichaypatra.jpg",
+    "source_name": "ONLINEKHABAR.COM"
+  },
+  {
+    "link": "https://newsofnepal.com/2026/12/16/800092/",
+    "title": "राष्ट्र बैंकले तोक्यो आजको विदेशी मुद्रा विनिमयदर, डलर १४७.४९ रुपैयाँ",
+    "description": "काठमाडौं । नेपाल राष्ट्र बैंकले आजका लागि विदेशी मुद्राको विनिमयदर सार्वजनिक गरेको छ। राष्ट्र बैंकका अनुसार अमेरिकी डलर एकको खरिददर १४६ रुपैयाँ ८९ पैसा र बिक्रीदर १४७ रुपैयाँ ४९ पैसा कायम गरिएको छ। त्यस्तै, युरोको बिक्रीदर १५८ रुपैयाँ ४३ पैसा, बेलायती पाउन्डको १८९ रुपैयाँ ३८ पैसा र स्वीस फ्र्याङ्कको १६९ रुपैयाँ ९७ पैसा तोकिएको छ।",
+    "categories": [
+      "Economic News"
+    ],
+    "pub_date": "2026-12-16T09:00:07+05:45",
+    "image_url": "https://newsofnepal.com/wp-content/uploads/2026/10/Euro-currence-of-europe-900px-768x480-1-150x150.jpg",
+    "source_name": "NEWSOFNEPAL.COM"
+  },
+  {
+    "link": "https://www.setopati.com/politics/404933",
+    "title": "ट्रम्पले भने– युद्ध अन्त्य गर्न जेलेन्स्कीले राष्ट्रपति पद छाड्नुपर्छ",
+    "description": "'उनी सुरूवातमा एउटा पूरै देशका राष्ट्रपति थिए, होइन? एउटा पूरै देश। अहिले उनको देशको २५ प्रतिशत भूभाग गुमेको छ। झन्डै १० लाख मानिस मारिएका छन्,' ट्रम्पले भने।",
+    "categories": [
+      "Political News"
+    ],
+    "pub_date": "2026-12-16T08:57:53+05:45",
+    "image_url": null,
+    "source_name": "SETOPATI.COM"
+  },
+  {
+    "link": "https://www.sidhakura.com/detail/32442",
+    "title": "सुर्खेतको गुर्भाकोटमा बाल सुधार गृह स्थापना हुने, प्रधानमन्त्री र मन्त्रीबीचको कार्यसम्पादन सम्झौतामा महत्त्वपूर्ण प्रगति",
+    "description": "कर्णाली प्रदेशमा बाल सुधार गृह स्थापना गर्ने प्रक्रियाअन्तर्गत सुर्खेतको गुर्भाकोट नगरपालिका वडा नं. १२, दहचौरमा १३ हजार ३७७ वर्गमिटर जग्गा एकिन गरिएको छ।",
+    "categories": [],
+    "pub_date": "2026-12-16T08:57:24+05:45",
+    "image_url": "https://www.sidhakura.com/uploads/posts/balen-sita_Sidhakura-1787140695.jpg",
+    "source_name": "SIDHAKURA.COM"
+  },
+  {
     "link": "https://www.sidhakura.com/detail/32441",
     "title": "पुटिनसँगको सम्बन्धबारे बोले ट्रम्प, जेलेन्स्कीको कडा आलोचना",
     "description": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्पले जी-२० शिखर सम्मेलन समापनका अवसरमा आयोजित पत्रकार सम्मेलनमा सम्मेलनलाई सफल भएको बताएका छन् ।",
@@ -1277,7 +1328,8 @@
     "title": "आज चार वटा संसदीय समितिको बैठक बस्दै",
     "description": "१ पुस, काठमाडौं । आज विभिन्न चार वटा संसदीय समितिको बैठक बस्दै छ । संसद् सचिवालयका अनुसार बुधबार कानुन, न्याय तथा मानव अधिकार समिति, कृषि तथा प्राकृतिक स्रोत समिति, पूर्वाधार विकास समिति र भोटेकोशी एवम् कालीगण्डकी करिडोर विपद् सम्बन्धी अध्ययन तथा अनुगमन संसदीय विशेष समितिको बैठक बस्ने भएको हो । आज बिहान ११ बजे बस्ने",
     "categories": [
-      "Breaking News"
+      "Breaking News",
+      "National News"
     ],
     "pub_date": "2026-12-16T06:26:30+05:45",
     "image_url": "https://www.onlinekhabar.com/wp-content/uploads/2025/09/sanghiya-samsad-sachibalaya.jpg",
@@ -1992,58 +2044,5 @@
     "pub_date": "2026-12-15T21:05:00+05:45",
     "image_url": null,
     "source_name": "SHILAPATRA.COM"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611990/npc-decides-to-keep-petroleum-product-prices-unchanged",
-    "title": "पेट्रोलियम पदार्थको मूल्य यथावत् राख्ने निगमको निर्णय",
-    "description": "काठमाडौं । नेपाल आयल निगमले पेट्रोलियम पदार्थको मूल्य यथावत् नै राख्ने निर्णय गरेको छ । इण्डियन आयल कर्पोरेसनबाट मंगलबार प्राप्त नयाँ खरिद मूल्यअनुसार निगम सञ्चालक समितिको आज बसेको बैठकले साविककै खुद्रा बिक्री मूल्य कायम राख्ने निर्णय",
-    "categories": [
-      "Economic News"
-    ],
-    "pub_date": "2026-12-15T21:04:54+05:45",
-    "image_url": "https://npcdn.ratopati.com/media/news/petrol11-1024x673_aWGKERZeSX.jpg",
-    "source_name": "RATOPATI.COM"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2078002/preparations-in-full-swing-for-dragon-boat-and-mountain-races-in-pokhara",
-    "title": "पोखरामा ड्रागन बोट र पर्वतीय दौडको तयारी तीव्र",
-    "description": "२९ मंसिर, पोखरा । नेपाल र चीनबीचको मैत्रीपूर्ण सम्बन्धलाई खेलकुद र पर्यटनमार्फत थप प्रगाढ बनाउने उद्देश्यसहित पुस ४ र ५ गते पोखरामा तेस्रो नेपाल–चीन मैत्री ड्रागन बोट रेस तथा पोखरा अन्तर्राष्ट्रिय पर्वतीय दौड प्रतियोगिता हुँदैछ । दुई दिन आयोजना हुने प्रतियोगितालाई खेलकुदसँगै संगीत, संस्कृति र खानाका परिकारको उत्सवका रूपमा समेत प्रस्तुत गर्ने तयारी गरिएको छ",
-    "categories": [],
-    "pub_date": "2026-12-15T21:04:14+05:45",
-    "image_url": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/dragonboat.jpg",
-    "source_name": "ONLINEKHABAR.COM"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611989/warren-buffetts-will-released-he-left-millions-of-dollars-to-employees-and-neighbors",
-    "title": "वारेन बफेटको इच्छापत्र सार्वजनिक : कर्मचारीदेखि छिमेकीसम्मलाई छाडे लाखौँ डलर",
-    "description": "काठमाडाैँ। अर्बपति लगानीकर्ता तथा परोपकारी वारेन बफेटले आफ्नो इच्छापत्रमा वर्षौँदेखि सँगै काम गरेका कर्मचारीलाई लाखौँ डलर छाडेका छन्, जसमा उनका निजी सहायकले ३० लाख डलर पाएका छन् । \n\nयही महिना ९६ वर्षको उमेरमा निधन भएका बर्कशायर",
-    "categories": [
-      "International News"
-    ],
-    "pub_date": "2026-12-15T21:04:08+05:45",
-    "image_url": "https://npcdn.ratopati.com/media/news/wren_JhrLfZnheh.webp",
-    "source_name": "RATOPATI.COM"
-  },
-  {
-    "link": "https://www.onlinekhabar.com/2026/12/2077992/week-long-sitaram-vivah-panchami-festival-concludes",
-    "title": "सप्ताहव्यापी सीताराम विवाहपञ्चमी महोत्सव सम्पन्न",
-    "description": "राम र जानकीको विवाहपश्चात जन्तीको रूपमा आएका साधुसन्तलाई ५६ व्यञ्जन मिष्ठान्न भोजन गराई बिदाइ गरेर महोत्सव सम्पन्न भएको हो ।",
-    "categories": [
-      "National News"
-    ],
-    "pub_date": "2026-12-15T20:56:29+05:45",
-    "image_url": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Ram-kalewa-3.jpg",
-    "source_name": "ONLINEKHABAR.COM"
-  },
-  {
-    "link": "https://www.ratopati.com/story/611988/tribal-protesters-enter-chhattisgarh-assembly-vandalize-occupy-chief-ministers-office",
-    "title": "छत्तीसगढ विधानसभा छिरेर आदिवासी प्रदर्शनकारीको तोडफोड, मुख्यमन्त्रीको कार्यकक्ष कब्जा",
-    "description": "काठमाडौँ । भारतको छत्तीसगढ विधानसभा परिसरमा मंगलबार आदिवासी प्रदर्शनकारीले तोडफोड गरेका छन् । उनीहरूले कुर्सी, सोफा र टेलिभिजन तोड्नुका साथै सदनको बैठक सञ्चालन हुने स्थान र मुख्यमन्त्रीको कार्यकक्ष कब्जा गरेका छन् ।\n\nआदिवासी समुदायका मानिसहरू ३२",
-    "categories": [
-      "International News"
-    ],
-    "pub_date": "2026-12-15T20:54:36+05:45",
-    "image_url": "https://npcdn.ratopati.com/media/news/india-bidhansabha_gUgbnJxJYg.webp",
-    "source_name": "RATOPATI.COM"
   }
 ]
