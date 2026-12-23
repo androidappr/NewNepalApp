@@ -21,7 +21,7 @@
     "source_name": "ONLINEKHABAR.COM"
   },
   {
-    "link": "https://www.gorkhapatraonline.com/news/233767",
+    "link": "https://gorkhapatraonline.com/news/233767",
     "title": "नेपालगन्जमा कृषि, पर्यटन तथा सांस्कृतिक महोत्सव सुरु",
     "description": "सिराज खान बाँके, पुस ८ गते । बाँकेको नेपालगन्जमा प्रथम कृषि, पर्यटन, व्यापार, सांस्कृतिक तथा सांगीतिक महामेला महोत्सव २०८३ बुधबारदेखि सुरु भएको छ । आदिवासी जनजातिको भाषा, भेषभूषा,...",
     "categories": [],
@@ -30,7 +30,7 @@
     "source_name": "GORKHAPATRAONLINE.COM"
   },
   {
-    "link": "https://www.gorkhapatraonline.com/news/233766",
+    "link": "https://gorkhapatraonline.com/news/233766",
     "title": "सुनकोशीका तीन ठाउँमा अस्थायी बेलिब्रिज जडान सुरु, पुसभित्रै सञ्चालनमा ल्याइने",
     "description": "खोटाङ, पुस ८ गते । खोटाङलाई पूर्वी तराईका विभिन्न जिल्लासँग जोड्ने सुनकोशी नदीस्थित तीन ठाउँमा अस्थायी बेलिब्रिज जडानको काम सुरु गरिएको छ । सुनकोशी नदीस्थित विभिन्न सडकखण्डमा पर्ने...",
     "categories": [
@@ -41,7 +41,7 @@
     "source_name": "GORKHAPATRAONLINE.COM"
   },
   {
-    "link": "https://www.gorkhapatraonline.com/news/233765",
+    "link": "https://gorkhapatraonline.com/news/233765",
     "title": "एनएफएल नेपाली फुटबलको नयाँ युगको सुरुआत हो : मन्त्री पोखरेल",
     "description": "काठमाडौँ, पुस ८ गते । शिक्षा तथा खेलकुदमन्त्री सस्मित पोखरेलले नेपाल फुटबल लिग (एनएफएल) नेपाली फुटबलका लागि नयाँ युगको सुरुआत भएको बताउनुभएको छ । आज यहाँ आयोजित एनएफएलको पहिलो संस्...",
     "categories": [
@@ -81,7 +81,7 @@
     "source_name": "ONLINEKHABAR.COM"
   },
   {
-    "link": "https://www.gorkhapatraonline.com/news/233763",
+    "link": "https://gorkhapatraonline.com/news/233763",
     "title": "फौजदारी न्याय प्रणालीलाई प्रभावकारी र  विश्वसनीय बनाउनुपर्छः प्रधान न्यायाधीश शर्मा",
     "description": "काठमाडौँ, पुस ८ गते । प्रधानन्यायाधीश डा मनोजकुमार शर्माले फौजदारी न्याय प्रणालीलाई प्रभावकारी र विश्वसनीय बनाउनुपर्ने बताउनुभएको छ ।महान्यायाधिवक्ता कार्यालयको ७६औँ स्थापना दिवसका...",
     "categories": [
@@ -189,15 +189,13 @@
     "link": "https://www.onlinekhabar.com/2026/12/2083156/nepal-airlines-to-lease-seven-narrow-body-aircraft",
     "title": "सात थान न्यारोबडी भाडामा ल्याउँदै नेपाल एयरलाइन्स",
     "description": "नेपाल एयरलाइन्सले अहिले उडान गरिरहेकै गन्तव्यमा व्यापार विस्तारका लागि सात वटा न्यारोबडी भाडामा लिने तयारी गरेको छ। अल्पकालका लागि आफैँले लिजिङ कम्पनी खोज्ने तयारी छ भने दीर्घकालीन लिजका लागि एयरबसले सहजीकरण गरिदिने छ। यसबारे एयरबससँग दुई चरण वार्ता पनि भइसकेको छ।",
-    "categories": [
-      "Breaking News"
-    ],
+    "categories": [],
     "pub_date": "2026-12-23T22:05:11+05:45",
     "image_url": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Nepal-airlinces-1.png",
     "source_name": "ONLINEKHABAR.COM"
   },
   {
-    "link": "https://www.gorkhapatraonline.com/news/233764",
+    "link": "https://gorkhapatraonline.com/news/233764",
     "title": "बालिका दुलही होइनन्, विवाहको उमेर घटाउने सुझाव आश्चर्यजनक",
     "description": "काठमाडौँ, पुस ८ गते । बालविवाह हुँदा  कानुन उल्लङ्घन र  अपराधका साथै  बालबालिकाको स्वास्थ्य, शिक्षा र मानवअधिकार हनन् हुने प्रमुख माध्यम भएकोले यसको अन्त्यका लागि सबै सरोकारवालाले...",
     "categories": [],
@@ -221,9 +219,7 @@
     "link": "https://www.onlinekhabar.com/2026/12/2083358/questions-raised-about-sudhan-and-sunil-in-the-meeting-called-by-ravi-but-balen-did-not-attend",
     "title": "रविले बोलाएको, बालेन नआएको बैठकमा उठ्यो सुधन र सुनीलमाथि प्रश्न",
     "description": "रास्वपा संसदीय दलको बैठकमा सुधनले ट्वाइलेटमा कर्मचारी थुनेको, सुनिलले ठेकेदार झुन्ड्याउँछु भनेको, प्रतिभाले सुकुमवासी व्यवस्थापनमा लापरबाही गरेको, अनि बाढीपीडितलाई उचित निकास नदिएका जस्ता विषय जोडदार उठे ।",
-    "categories": [
-      "Breaking News"
-    ],
+    "categories": [],
     "pub_date": "2026-12-23T22:03:27+05:45",
     "image_url": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/sudhan-gurung-sunil-lamsal.jpg",
     "source_name": "ONLINEKHABAR.COM"
@@ -241,9 +237,7 @@
     "link": "https://www.onlinekhabar.com/2026/12/2083188/i-was-betrayed-twice-by-the-balen-government-i-will-not-make-a-new-agreement-now",
     "title": "‘बालेन सरकारबाट दुई पटक धोका खाएँ, अब नयाँ सहमति गर्दिनँ’",
     "description": "सहमति त यही सरकारसँग दुई–दुई पटक भइसकेको छ । तर दुवै पटक धोका भएको छ । अब फेरि के सहमति गर्ने ? पहिले भएका सहमति नै कार्यान्वयन हुनुपर्छ ।",
-    "categories": [
-      "Breaking News"
-    ],
+    "categories": [],
     "pub_date": "2026-12-23T22:01:50+05:45",
     "image_url": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Govinda-kc-6.jpg",
     "source_name": "ONLINEKHABAR.COM"
@@ -281,9 +275,7 @@
     "link": "https://www.onlinekhabar.com/2026/12/2082632/the-prime-minister-did-not-consider-it-necessary-to-consult-with-the-party-president-and-the-speaker-before-the-special-convention",
     "title": "विशेष अधिवेशनअघि पार्टी सभापति र सभामुखसँग परामर्श पनि आवश्यक ठानेनन् प्रधानमन्त्रीले",
     "description": "सभापति र सभामुखलाई भेट्न चासो नदिएका प्रधानमन्त्रीले संसद्को विशेष अधिवेशन सुरु हुनुभन्दा अघिल्लो दिन सोमबार रास्वपा संसदीय दलका उपनेता गणेश पराजुली र रास्वपाका मुख्य सचेतक कविन्द्र बुर्लाकोटीसँग छलफल गरेका थिए ।",
-    "categories": [
-      "Breaking News"
-    ],
+    "categories": [],
     "pub_date": "2026-12-23T22:00:32+05:45",
     "image_url": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/banner-1248x609-1.jpg",
     "source_name": "ONLINEKHABAR.COM"
@@ -323,9 +315,7 @@
     "link": "https://www.onlinekhabar.com/2026/12/2083310/after-dragging-out-the-khagendra-sunar-case-for-three-months-the-rashtriya-swayamsevak-sangh-rss-finally-dropped-the-case",
     "title": "खगेन्द्र सुनार प्रकरणलाई तीन महिना झुलाएर अन्तत: पन्छियो रास्वपा",
     "description": "खगेन्द्र सुनारको भनिएको आवाजलाई पार्टीले गठन गरेको छानविन समितिबाट फरेन्सिक परीक्षण हुन नसकेपछि रास्वपाले उक्त अडियोको थप अनुसन्धान गर्न सरकारलाई गुहारेको छ ।",
-    "categories": [
-      "Breaking News"
-    ],
+    "categories": [],
     "pub_date": "2026-12-23T21:58:07+05:45",
     "image_url": "https://www.onlinekhabar.com/wp-content/uploads/2026/10/Khagendra-Sunar-2.png",
     "source_name": "ONLINEKHABAR.COM"
@@ -435,7 +425,7 @@
     "source_name": "BIZMANDU.COM"
   },
   {
-    "link": "https://www.gorkhapatraonline.com/news/233762",
+    "link": "https://gorkhapatraonline.com/news/233762",
     "title": "स्वास्थ्य बीमा बोर्डको कार्यकारी निर्देशकमा बुद्धकाजी श्रेष्ठ",
     "description": "काठमाडौँ, पुस ८ गते । स्वास्थ्य बीमा बोर्डको कार्यकारी निर्देशकमा बीमा क्षेत्रका विज्ञ प्राध्यापक बुद्धकाजी श्रेष्ठ नियुक्त हुनुभएको छ ।मन्त्रीपरिषद्को पछिल्लो बैठकले श्रेष्ठलाई बो...",
     "categories": [
@@ -559,7 +549,7 @@
     "source_name": "ONLINEKHABAR.COM"
   },
   {
-    "link": "https://www.gorkhapatraonline.com/news/233761",
+    "link": "https://gorkhapatraonline.com/news/233761",
     "title": "महोत्सवले आर्थिक गतिविधि चलायमान बनाउँछ: मुख्यमन्त्री आचार्य",
     "description": "सिराज खान बाँके, पुस ८ गते । लुम्बिनी प्रदेशका मुख्यमन्त्री चेत नारायण आचार्यले आर्थिक बिकासका लागि स्थानीयस्तरमा आयोजना गरिने मेला महोत्सवको ठुलो महत्त्व रहेको बताउनु भएको छ। बाँक...",
     "categories": [],
@@ -812,7 +802,7 @@
     "source_name": "ONLINEKHABAR.COM"
   },
   {
-    "link": "https://www.gorkhapatraonline.com/news/233760",
+    "link": "https://gorkhapatraonline.com/news/233760",
     "title": "इनम सापकोटा प्रकरण : नौ जनाविरुद्ध तीन कसुरमा मुद्दा चलाउन सिफारिस",
     "description": "काठमाडौँ, पुस ८ गते । विचौलियाको आरोपमा पक्राउ परेका झापाका इनम सापकोटासँग जोडिएको आर्थिक कारोबार तथा गैरकानुनी गतिविधिबारे प्रहरीले झन्डै तीन महिना लगाएर गरेको अनुसन्धान पूरा गरेक...",
     "categories": [
@@ -883,7 +873,7 @@
     "source_name": "NEWSOFNEPAL.COM"
   },
   {
-    "link": "https://www.gorkhapatraonline.com/news/233759",
+    "link": "https://gorkhapatraonline.com/news/233759",
     "title": "तास कारखानामा छापा, एक चिनियाँसहित पाँच जना पक्राउ",
     "description": "सरिता दाहालहेटौंडा, पुस ८ गते । मकवानपुर प्रशासन र प्रहरी कार्यालयले तास बनाउने कारखानामा छापा हानेको छ । छापा गर्दा अवैध उत्पादन भइरहेको पाइएपछि पाँच जनालाई प्रहरीले नियन्त्रणमा ल...",
     "categories": [],
@@ -930,7 +920,6 @@
     "title": "एनएफएलको लोगो र फेन्टासी लिग सार्वजनिक",
     "description": "पहिलो संस्करणको नेपाल फुटबल लिग (एनएफएल) को आधिकारिक लोगो, वेब पोर्टल र फेन्टासी लिग सार्वजनिक गरिएको छ।",
     "categories": [
-      "Breaking News",
       "Sports News"
     ],
     "pub_date": "2026-12-23T19:57:00+05:45",
@@ -949,7 +938,7 @@
     "source_name": "SHILAPATRA.COM"
   },
   {
-    "link": "https://www.gorkhapatraonline.com/news/233758",
+    "link": "https://gorkhapatraonline.com/news/233758",
     "title": "मेरिङदेनमा ३८ भूमिहीनलाई निस्सा वितरण",
     "description": "साहारा लिम्बूताप्लेजुङ, पुस ८ गते । ताप्लेजुङको मेरिङदेन गाउँपालिकाले भूमिहीन दलित, भूमिहीन सुकुम्बासी तथा अव्यवस्थित बसोबासी गरी ३८ जनालाई निस्सा वितरण गरेको छ ।गाउँपालिकाको आयोजन...",
     "categories": [],
